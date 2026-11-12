@@ -25,7 +25,6 @@
 #define DANO_MY 26
 #define D_B_N 34
 #define D_B_P 60
-
 typedef struct {
     int linha;
     int coluna;
