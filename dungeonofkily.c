@@ -602,7 +602,6 @@ char simboloNaTela(Fase *fase, Jogador *jogador, int linha, int coluna) {
     return fase->mapa[linha][coluna];
 }
 
-
 int jogarAndar(Fase *fase, Jogador *jogador) {
     char comando;
     char mensagem[MSG_TAM];
